@@ -1,0 +1,6 @@
+{
+  "name": "Word & Character Counter",
+  "description": "A fast, 100% private, client-side word and character counter with real-time reading time, platform limits, and keyword density analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

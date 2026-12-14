@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Word & Character Counter — Free, Private &amp; Instant Text Analyzer</title>
+    <meta name="description" content="Count words, characters, sentences, paragraphs, reading time, and keyword density instantly in your browser. 100% private with zero server uploads." />
+    <meta property="og:title" content="Word & Character Counter — Free, Private &amp; Instant Text Analyzer" />
+    <meta property="og:description" content="Count words, characters, sentences, paragraphs, reading time, and keyword density instantly in your browser. 100% private with zero server uploads." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('wcc_theme');
+          if (saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="min-h-[100dvh] overflow-x-hidden bg-[#F4F2EC] text-[#2C2A26] dark:bg-[#1A1D1B] dark:text-[#E6E4DD] antialiased selection:bg-[#E9EFEA] selection:text-[#2C2A26] dark:selection:bg-[#4F6D5A]/45 dark:selection:text-[#E6E4DD]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
